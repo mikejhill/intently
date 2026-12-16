@@ -1,6 +1,8 @@
 .gradle/
 .kotlin/
 build/
+# Source packages named "build" (the build-logic package) are not build outputs.
+!**/src/**/build/
 local.properties
 .idea/
 *.iml
