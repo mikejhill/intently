@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.build.logic
+package io.github.mikejhill.intently.build.logic
 
 import org.gradle.api.Plugin
 import org.gradle.api.Project

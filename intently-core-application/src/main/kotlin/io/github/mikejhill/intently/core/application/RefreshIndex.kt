@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.core.application
+package io.github.mikejhill.intently.core.application
 
 /**
  * Brings the index up to date with installed packages: rescans packages that are new or whose

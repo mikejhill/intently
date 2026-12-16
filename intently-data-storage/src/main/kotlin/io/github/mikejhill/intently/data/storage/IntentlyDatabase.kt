@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.data.storage
+package io.github.mikejhill.intently.data.storage
 
 import android.content.Context
 import androidx.room.Database
@@ -11,7 +11,7 @@ import androidx.room.RoomDatabase
     version = 1,
     exportSchema = true,
 )
-public abstract class WorkbenchDatabase : RoomDatabase() {
+public abstract class IntentlyDatabase : RoomDatabase() {
     internal abstract fun indexDao(): IndexDao
 
     internal abstract fun savedLaunchDao(): SavedLaunchDao
@@ -21,11 +21,11 @@ public abstract class WorkbenchDatabase : RoomDatabase() {
     /** Opening helpers. */
     public companion object {
         /** Opens the on-disk database. */
-        public fun open(context: Context): WorkbenchDatabase =
-            Room.databaseBuilder(context, WorkbenchDatabase::class.java, "workbench.db").build()
+        public fun open(context: Context): IntentlyDatabase =
+            Room.databaseBuilder(context, IntentlyDatabase::class.java, "intently.db").build()
 
         /** An in-memory database for tests. */
-        public fun inMemory(context: Context): WorkbenchDatabase =
-            Room.inMemoryDatabaseBuilder(context, WorkbenchDatabase::class.java).allowMainThreadQueries().build()
+        public fun inMemory(context: Context): IntentlyDatabase =
+            Room.inMemoryDatabaseBuilder(context, IntentlyDatabase::class.java).allowMainThreadQueries().build()
     }
 }

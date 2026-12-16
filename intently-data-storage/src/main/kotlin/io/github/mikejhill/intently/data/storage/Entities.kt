@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.data.storage
+package io.github.mikejhill.intently.data.storage
 
 import androidx.room.Entity
 import androidx.room.ForeignKey

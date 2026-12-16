@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.feature.common
+package io.github.mikejhill.intently.feature.common
 
 import android.content.pm.PackageManager
 import androidx.compose.foundation.Image

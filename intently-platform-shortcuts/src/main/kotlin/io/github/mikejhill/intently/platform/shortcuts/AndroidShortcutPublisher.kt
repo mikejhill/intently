@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.platform.shortcuts
+package io.github.mikejhill.intently.platform.shortcuts
 
 import android.content.ComponentName
 import android.content.Context
@@ -10,8 +10,8 @@ import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.graphics.drawable.Icon
 import androidx.core.graphics.createBitmap
-import io.github.mikejhill.activityworkbench.core.application.ShortcutPublisher
-import io.github.mikejhill.activityworkbench.core.domain.SavedLaunch
+import io.github.mikejhill.intently.core.application.ShortcutPublisher
+import io.github.mikejhill.intently.core.domain.SavedLaunch
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 

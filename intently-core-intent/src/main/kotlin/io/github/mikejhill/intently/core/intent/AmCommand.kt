@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.core.intent
+package io.github.mikejhill.intently.core.intent
 
 /**
  * Builds the `am` command (and its `adb shell` wrapper) that sends an [IntentSpec] from a

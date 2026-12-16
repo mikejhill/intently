@@ -1,11 +1,11 @@
-package io.github.mikejhill.activityworkbench.app
+package io.github.mikejhill.intently.app
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import io.github.mikejhill.activityworkbench.app.ui.WorkbenchApp
-import io.github.mikejhill.activityworkbench.app.ui.WorkbenchTheme
+import io.github.mikejhill.intently.app.ui.IntentlyApp
+import io.github.mikejhill.intently.app.ui.IntentlyTheme
 
 /** The single UI activity. It is also the launch host, so launches start from it. */
 class MainActivity : ComponentActivity() {
@@ -14,8 +14,8 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         container.activityHost.attach(this)
         setContent {
-            WorkbenchTheme {
-                WorkbenchApp(container)
+            IntentlyTheme {
+                IntentlyApp(container)
             }
         }
     }

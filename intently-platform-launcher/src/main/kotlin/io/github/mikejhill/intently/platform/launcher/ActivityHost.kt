@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.platform.launcher
+package io.github.mikejhill.intently.platform.launcher
 
 import android.content.Intent
 import androidx.activity.ComponentActivity
@@ -39,7 +39,7 @@ public class ActivityHost {
     public suspend fun startForResult(intent: Intent): ActivityResult {
         val host = checkNotNull(current) { "Start for result needs the app in front." }
         return suspendCancellableCoroutine { continuation ->
-            val key = "workbench-result-${requestCounter.incrementAndGet()}"
+            val key = "intently-result-${requestCounter.incrementAndGet()}"
             var launcher: androidx.activity.result.ActivityResultLauncher<Intent>? = null
             launcher =
                 host.activityResultRegistry.register(key, ActivityResultContracts.StartActivityForResult()) { result ->

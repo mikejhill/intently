@@ -47,7 +47,7 @@
           "key": "android.intent.extra.TEXT",
           "type": "string",
           "required": true,
-          "example": "Shared from Activity Workbench"
+          "example": "Shared from Intently"
         }
       ],
       "tags": [

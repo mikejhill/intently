@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.feature.common
+package io.github.mikejhill.intently.feature.common
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -13,7 +13,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
-import io.github.mikejhill.activityworkbench.core.domain.LaunchOutcome
+import io.github.mikejhill.intently.core.domain.LaunchOutcome
 
 /** Shows what a launch did: delivered, a returned result with its extras, or why it failed. */
 @Composable

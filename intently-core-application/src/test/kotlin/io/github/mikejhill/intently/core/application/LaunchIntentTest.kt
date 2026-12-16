@@ -1,13 +1,13 @@
-package io.github.mikejhill.activityworkbench.core.application
+package io.github.mikejhill.intently.core.application
 
-import io.github.mikejhill.activityworkbench.core.domain.FailureReason
-import io.github.mikejhill.activityworkbench.core.domain.LaunchOutcome
-import io.github.mikejhill.activityworkbench.core.domain.SavedLaunch
-import io.github.mikejhill.activityworkbench.core.intent.IntentSpec
-import io.github.mikejhill.activityworkbench.core.intent.LaunchMode
-import io.github.mikejhill.activityworkbench.core.testing.FakeIntentLauncher
-import io.github.mikejhill.activityworkbench.core.testing.FakeLaunchHistory
-import io.github.mikejhill.activityworkbench.core.testing.FakeSavedLaunchStore
+import io.github.mikejhill.intently.core.domain.FailureReason
+import io.github.mikejhill.intently.core.domain.LaunchOutcome
+import io.github.mikejhill.intently.core.domain.SavedLaunch
+import io.github.mikejhill.intently.core.intent.IntentSpec
+import io.github.mikejhill.intently.core.intent.LaunchMode
+import io.github.mikejhill.intently.core.testing.FakeIntentLauncher
+import io.github.mikejhill.intently.core.testing.FakeLaunchHistory
+import io.github.mikejhill.intently.core.testing.FakeSavedLaunchStore
 import kotlinx.coroutines.test.runTest
 import java.time.Clock
 import java.time.Instant

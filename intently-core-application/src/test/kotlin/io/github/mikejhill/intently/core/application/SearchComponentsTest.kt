@@ -1,18 +1,18 @@
-package io.github.mikejhill.activityworkbench.core.application
+package io.github.mikejhill.intently.core.application
 
-import io.github.mikejhill.activityworkbench.core.catalogue.CatalogueParser
-import io.github.mikejhill.activityworkbench.core.domain.ComponentKind
-import io.github.mikejhill.activityworkbench.core.domain.ComponentQuery
-import io.github.mikejhill.activityworkbench.core.testing.FakeCatalogueSource
-import io.github.mikejhill.activityworkbench.core.testing.FakeComponentIndex
-import io.github.mikejhill.activityworkbench.core.testing.TestData.indexedPackage
+import io.github.mikejhill.intently.core.catalogue.CatalogueParser
+import io.github.mikejhill.intently.core.domain.ComponentKind
+import io.github.mikejhill.intently.core.domain.ComponentQuery
+import io.github.mikejhill.intently.core.testing.FakeCatalogueSource
+import io.github.mikejhill.intently.core.testing.FakeComponentIndex
+import io.github.mikejhill.intently.core.testing.TestData.indexedPackage
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertTrue
 
-class SearchWorkbenchTest {
+class SearchComponentsTest {
     private val catalogue =
         CatalogueParser.parse(
             """
@@ -26,7 +26,7 @@ class SearchWorkbenchTest {
         )
     private val index = FakeComponentIndex()
 
-    private fun search(manufacturer: String) = SearchWorkbench(index, FakeCatalogueSource(catalogue), DeviceProfile(sdk = 36, manufacturer = manufacturer))
+    private fun search(manufacturer: String) = SearchComponents(index, FakeCatalogueSource(catalogue), DeviceProfile(sdk = 36, manufacturer = manufacturer))
 
     @Test
     fun `combines components and catalogue entries for this device`() =
@@ -59,8 +59,8 @@ class SearchWorkbenchTest {
     fun `matching needs every word somewhere in the entry`() {
         val wifi = catalogue.first()
 
-        assertTrue(SearchWorkbench.matches(wifi, "network wifi_settings"))
-        assertTrue(SearchWorkbench.matches(wifi, "  "))
-        assertEquals(false, SearchWorkbench.matches(wifi, "network bluetooth"))
+        assertTrue(SearchComponents.matches(wifi, "network wifi_settings"))
+        assertTrue(SearchComponents.matches(wifi, "  "))
+        assertEquals(false, SearchComponents.matches(wifi, "network bluetooth"))
     }
 }

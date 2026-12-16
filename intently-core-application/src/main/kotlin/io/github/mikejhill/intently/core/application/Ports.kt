@@ -1,16 +1,16 @@
-package io.github.mikejhill.activityworkbench.core.application
+package io.github.mikejhill.intently.core.application
 
-import io.github.mikejhill.activityworkbench.core.catalogue.CatalogueEntry
-import io.github.mikejhill.activityworkbench.core.domain.AppComponent
-import io.github.mikejhill.activityworkbench.core.domain.AppPackage
-import io.github.mikejhill.activityworkbench.core.domain.ComponentQuery
-import io.github.mikejhill.activityworkbench.core.domain.IndexedPackage
-import io.github.mikejhill.activityworkbench.core.domain.LaunchOutcome
-import io.github.mikejhill.activityworkbench.core.domain.LaunchRecord
-import io.github.mikejhill.activityworkbench.core.domain.PackageStamp
-import io.github.mikejhill.activityworkbench.core.domain.SavedLaunch
-import io.github.mikejhill.activityworkbench.core.intent.IntentSpec
-import io.github.mikejhill.activityworkbench.core.intent.LaunchMode
+import io.github.mikejhill.intently.core.catalogue.CatalogueEntry
+import io.github.mikejhill.intently.core.domain.AppComponent
+import io.github.mikejhill.intently.core.domain.AppPackage
+import io.github.mikejhill.intently.core.domain.ComponentQuery
+import io.github.mikejhill.intently.core.domain.IndexedPackage
+import io.github.mikejhill.intently.core.domain.LaunchOutcome
+import io.github.mikejhill.intently.core.domain.LaunchRecord
+import io.github.mikejhill.intently.core.domain.PackageStamp
+import io.github.mikejhill.intently.core.domain.SavedLaunch
+import io.github.mikejhill.intently.core.intent.IntentSpec
+import io.github.mikejhill.intently.core.intent.LaunchMode
 import kotlinx.coroutines.flow.Flow
 
 /** Reads installed packages from the system. */

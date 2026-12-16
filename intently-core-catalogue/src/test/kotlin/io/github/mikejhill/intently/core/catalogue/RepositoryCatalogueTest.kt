@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.core.catalogue
+package io.github.mikejhill.intently.core.catalogue
 
 import java.io.File
 import kotlin.test.Test
@@ -6,7 +6,7 @@ import kotlin.test.assertTrue
 
 /** Every file contributed under the repository's catalogue/ directory must parse. */
 class RepositoryCatalogueTest {
-    private val root = File(System.getProperty("workbench.catalogueDir"))
+    private val root = File(System.getProperty("intently.catalogueDir"))
 
     @Test
     fun `every catalogue file parses and ids are unique`() {

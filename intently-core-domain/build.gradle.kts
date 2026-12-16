@@ -1,7 +1,7 @@
 plugins {
-    alias(libs.plugins.workbench.jvm.library)
+    alias(libs.plugins.intently.jvm.library)
 }
 
 dependencies {
-    api(projects.activityWorkbenchCoreIntent)
+    api(projects.intentlyCoreIntent)
 }

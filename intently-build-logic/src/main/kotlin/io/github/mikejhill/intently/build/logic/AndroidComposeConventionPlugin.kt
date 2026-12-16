@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.build.logic
+package io.github.mikejhill.intently.build.logic
 
 import com.android.build.api.dsl.ApplicationExtension
 import com.android.build.api.dsl.LibraryExtension
@@ -7,7 +7,7 @@ import org.gradle.api.Project
 import org.gradle.kotlin.dsl.dependencies
 import org.gradle.kotlin.dsl.findByType
 
-/** Adds Jetpack Compose to an Android module that already applies an Activity Workbench Android convention. */
+/** Adds Jetpack Compose to an Android module that already applies an Intently Android convention. */
 class AndroidComposeConventionPlugin : Plugin<Project> {
     override fun apply(target: Project): Unit =
         with(target) {

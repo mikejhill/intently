@@ -1,7 +1,7 @@
 // The app declares QUERY_ALL_PACKAGES: it exists to list and launch every installed app.
 @file:SuppressLint("QueryPermissionsNeeded")
 
-package io.github.mikejhill.activityworkbench.platform.packages
+package io.github.mikejhill.intently.platform.packages
 
 import android.annotation.SuppressLint
 import android.content.Intent

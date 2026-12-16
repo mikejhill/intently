@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.core.domain
+package io.github.mikejhill.intently.core.domain
 
 /** What identifies one installed version of a package, used to detect changes cheaply. */
 public data class PackageStamp(

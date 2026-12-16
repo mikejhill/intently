@@ -1,9 +1,9 @@
-package io.github.mikejhill.activityworkbench.core.catalogue
+package io.github.mikejhill.intently.core.catalogue
 
-import io.github.mikejhill.activityworkbench.core.intent.ComponentName
-import io.github.mikejhill.activityworkbench.core.intent.ExtraParseResult
-import io.github.mikejhill.activityworkbench.core.intent.ExtraType
-import io.github.mikejhill.activityworkbench.core.intent.LaunchMode
+import io.github.mikejhill.intently.core.intent.ComponentName
+import io.github.mikejhill.intently.core.intent.ExtraParseResult
+import io.github.mikejhill.intently.core.intent.ExtraType
+import io.github.mikejhill.intently.core.intent.LaunchMode
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json

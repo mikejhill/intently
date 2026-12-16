@@ -1,15 +1,15 @@
-package io.github.mikejhill.activityworkbench.core.application
+package io.github.mikejhill.intently.core.application
 
-import io.github.mikejhill.activityworkbench.core.catalogue.CatalogueEntry
-import io.github.mikejhill.activityworkbench.core.domain.AppComponent
-import io.github.mikejhill.activityworkbench.core.domain.ComponentKind
-import io.github.mikejhill.activityworkbench.core.domain.ComponentQuery
+import io.github.mikejhill.intently.core.catalogue.CatalogueEntry
+import io.github.mikejhill.intently.core.domain.AppComponent
+import io.github.mikejhill.intently.core.domain.ComponentKind
+import io.github.mikejhill.intently.core.domain.ComponentQuery
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.flow
 
 /** Searches indexed components and the catalogue together. */
-public class SearchWorkbench(
+public class SearchComponents(
     private val index: ComponentIndex,
     private val catalogue: CatalogueSource,
     private val device: DeviceProfile,

@@ -1,15 +1,15 @@
-package io.github.mikejhill.activityworkbench.data.storage
+package io.github.mikejhill.intently.data.storage
 
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import io.github.mikejhill.activityworkbench.core.domain.AppScope
-import io.github.mikejhill.activityworkbench.core.domain.ComponentQuery
-import io.github.mikejhill.activityworkbench.core.domain.SavedLaunch
-import io.github.mikejhill.activityworkbench.core.intent.Extra
-import io.github.mikejhill.activityworkbench.core.intent.ExtraValue
-import io.github.mikejhill.activityworkbench.core.intent.IntentSpec
-import io.github.mikejhill.activityworkbench.core.intent.LaunchMode
-import io.github.mikejhill.activityworkbench.core.testing.TestData.indexedPackage
+import io.github.mikejhill.intently.core.domain.AppScope
+import io.github.mikejhill.intently.core.domain.ComponentQuery
+import io.github.mikejhill.intently.core.domain.SavedLaunch
+import io.github.mikejhill.intently.core.intent.Extra
+import io.github.mikejhill.intently.core.intent.ExtraValue
+import io.github.mikejhill.intently.core.intent.IntentSpec
+import io.github.mikejhill.intently.core.intent.LaunchMode
+import io.github.mikejhill.intently.core.testing.TestData.indexedPackage
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
 import org.junit.After
@@ -20,7 +20,7 @@ import kotlin.test.assertEquals
 
 @RunWith(AndroidJUnit4::class)
 class RoomRepositoriesTest {
-    private val db = WorkbenchDatabase.inMemory(ApplicationProvider.getApplicationContext())
+    private val db = IntentlyDatabase.inMemory(ApplicationProvider.getApplicationContext())
     private val index = RoomComponentIndex(db)
     private val saved = RoomSavedLaunchStore(db)
 

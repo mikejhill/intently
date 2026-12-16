@@ -7,15 +7,15 @@ import org.gradle.api.tasks.PathSensitivity
 import org.gradle.api.tasks.TaskAction
 
 plugins {
-    alias(libs.plugins.workbench.android.application)
-    alias(libs.plugins.workbench.android.compose)
+    alias(libs.plugins.intently.android.application)
+    alias(libs.plugins.intently.android.compose)
 }
 
 android {
-    namespace = "io.github.mikejhill.activityworkbench.app"
+    namespace = "io.github.mikejhill.intently.app"
 
     defaultConfig {
-        applicationId = "io.github.mikejhill.activityworkbench"
+        applicationId = "io.github.mikejhill.intently"
         versionCode = 1
         versionName = "0.1.0"
     }
@@ -64,19 +64,19 @@ androidComponents {
 }
 
 dependencies {
-    implementation(projects.activityWorkbenchCoreApplication)
-    implementation(projects.activityWorkbenchDataStorage)
-    implementation(projects.activityWorkbenchPlatformPackages)
-    implementation(projects.activityWorkbenchPlatformLauncher)
-    implementation(projects.activityWorkbenchPlatformShortcuts)
-    implementation(projects.activityWorkbenchFeatureCommon)
-    implementation(projects.activityWorkbenchFeatureBrowse)
-    implementation(projects.activityWorkbenchFeatureEditor)
-    implementation(projects.activityWorkbenchFeatureSaved)
+    implementation(projects.intentlyCoreApplication)
+    implementation(projects.intentlyDataStorage)
+    implementation(projects.intentlyPlatformPackages)
+    implementation(projects.intentlyPlatformLauncher)
+    implementation(projects.intentlyPlatformShortcuts)
+    implementation(projects.intentlyFeatureCommon)
+    implementation(projects.intentlyFeatureBrowse)
+    implementation(projects.intentlyFeatureEditor)
+    implementation(projects.intentlyFeatureSaved)
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.activity.compose)
     implementation(libs.kotlinx.coroutines.android)
 
-    testImplementation(projects.activityWorkbenchCoreTesting)
+    testImplementation(projects.intentlyCoreTesting)
 }

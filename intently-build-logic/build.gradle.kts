@@ -2,7 +2,7 @@ plugins {
     `kotlin-dsl`
 }
 
-group = "io.github.mikejhill.activityworkbench"
+group = "io.github.mikejhill.intently"
 
 kotlin {
     jvmToolchain(21)
@@ -18,20 +18,20 @@ dependencies {
 gradlePlugin {
     plugins {
         register("jvmLibrary") {
-            id = "workbench.jvm.library"
-            implementationClass = "io.github.mikejhill.activityworkbench.build.logic.JvmLibraryConventionPlugin"
+            id = "intently.jvm.library"
+            implementationClass = "io.github.mikejhill.intently.build.logic.JvmLibraryConventionPlugin"
         }
         register("androidLibrary") {
-            id = "workbench.android.library"
-            implementationClass = "io.github.mikejhill.activityworkbench.build.logic.AndroidLibraryConventionPlugin"
+            id = "intently.android.library"
+            implementationClass = "io.github.mikejhill.intently.build.logic.AndroidLibraryConventionPlugin"
         }
         register("androidApplication") {
-            id = "workbench.android.application"
-            implementationClass = "io.github.mikejhill.activityworkbench.build.logic.AndroidApplicationConventionPlugin"
+            id = "intently.android.application"
+            implementationClass = "io.github.mikejhill.intently.build.logic.AndroidApplicationConventionPlugin"
         }
         register("androidCompose") {
-            id = "workbench.android.compose"
-            implementationClass = "io.github.mikejhill.activityworkbench.build.logic.AndroidComposeConventionPlugin"
+            id = "intently.android.compose"
+            implementationClass = "io.github.mikejhill.intently.build.logic.AndroidComposeConventionPlugin"
         }
     }
 }

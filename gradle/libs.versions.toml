@@ -90,8 +90,8 @@ room = { id = "androidx.room", version.ref = "room" }
 detekt = { id = "dev.detekt", version.ref = "detekt" }
 ktlint = { id = "org.jlleitschuh.gradle.ktlint", version.ref = "ktlintGradle" }
 
-# Convention plugins (defined in activity-workbench-build-logic)
-workbench-jvm-library = { id = "workbench.jvm.library" }
-workbench-android-library = { id = "workbench.android.library" }
-workbench-android-application = { id = "workbench.android.application" }
-workbench-android-compose = { id = "workbench.android.compose" }
+# Convention plugins (defined in intently-build-logic)
+intently-jvm-library = { id = "intently.jvm.library" }
+intently-android-library = { id = "intently.android.library" }
+intently-android-application = { id = "intently.android.application" }
+intently-android-compose = { id = "intently.android.compose" }

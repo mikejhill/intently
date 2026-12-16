@@ -1,11 +1,11 @@
-package io.github.mikejhill.activityworkbench.app
+package io.github.mikejhill.intently.app
 
 import android.content.Context
 import android.util.Log
-import io.github.mikejhill.activityworkbench.core.application.CatalogueSource
-import io.github.mikejhill.activityworkbench.core.catalogue.CatalogueEntry
-import io.github.mikejhill.activityworkbench.core.catalogue.CatalogueException
-import io.github.mikejhill.activityworkbench.core.catalogue.CatalogueParser
+import io.github.mikejhill.intently.core.application.CatalogueSource
+import io.github.mikejhill.intently.core.catalogue.CatalogueEntry
+import io.github.mikejhill.intently.core.catalogue.CatalogueException
+import io.github.mikejhill.intently.core.catalogue.CatalogueParser
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock

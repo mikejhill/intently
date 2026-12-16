@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.feature.editor
+package io.github.mikejhill.intently.feature.editor
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -41,11 +41,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import io.github.mikejhill.activityworkbench.core.domain.LaunchOutcome
-import io.github.mikejhill.activityworkbench.core.intent.ExtraType
-import io.github.mikejhill.activityworkbench.core.intent.LaunchMode
-import io.github.mikejhill.activityworkbench.feature.common.OutcomeCard
-import io.github.mikejhill.activityworkbench.feature.common.rememberCopyText
+import io.github.mikejhill.intently.core.domain.LaunchOutcome
+import io.github.mikejhill.intently.core.intent.ExtraType
+import io.github.mikejhill.intently.core.intent.LaunchMode
+import io.github.mikejhill.intently.feature.common.OutcomeCard
+import io.github.mikejhill.intently.feature.common.rememberCopyText
 
 /** The intent editor, bound to [viewModel]. [onMessage] shows a transient message. */
 @Composable

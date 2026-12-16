@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.platform.packages
+package io.github.mikejhill.intently.platform.packages
 
 import android.content.Context
 import android.content.Intent
@@ -7,12 +7,12 @@ import android.content.pm.ComponentInfo
 import android.content.pm.PackageInfo
 import android.content.pm.PackageManager
 import android.util.Log
-import io.github.mikejhill.activityworkbench.core.application.PackageScanner
-import io.github.mikejhill.activityworkbench.core.domain.AppComponent
-import io.github.mikejhill.activityworkbench.core.domain.AppPackage
-import io.github.mikejhill.activityworkbench.core.domain.ComponentKind
-import io.github.mikejhill.activityworkbench.core.domain.IndexedPackage
-import io.github.mikejhill.activityworkbench.core.domain.PackageStamp
+import io.github.mikejhill.intently.core.application.PackageScanner
+import io.github.mikejhill.intently.core.domain.AppComponent
+import io.github.mikejhill.intently.core.domain.AppPackage
+import io.github.mikejhill.intently.core.domain.ComponentKind
+import io.github.mikejhill.intently.core.domain.IndexedPackage
+import io.github.mikejhill.intently.core.domain.PackageStamp
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext

@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.core.intent
+package io.github.mikejhill.intently.core.intent
 
 /**
  * Reads an `am start` / `am broadcast` / `am start-service` command, with or without an

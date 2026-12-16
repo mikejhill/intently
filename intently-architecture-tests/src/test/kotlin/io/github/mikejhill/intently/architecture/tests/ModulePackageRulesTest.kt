@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.architecture.tests
+package io.github.mikejhill.intently.architecture.tests
 
 import com.lemonappdev.konsist.api.Konsist
 import org.junit.jupiter.api.Test
@@ -9,8 +9,8 @@ import kotlin.test.assertTrue
 /**
  * Module and package naming, checked on every source file:
  *
- * - every module directory is named `activity-workbench-<part>-<part>…`, after the root project;
- * - every file in module `activity-workbench-a-b` lives in package `io.github.mikejhill.activityworkbench.a.b`
+ * - every module directory is named `intently-<part>-<part>…`, after the root project;
+ * - every file in module `intently-a-b` lives in package `io.github.mikejhill.intently.a.b`
  *   (or below it), so the package says which module a class comes from;
  * - no module's package is a prefix of another's, so packages never overlap across modules.
  */
@@ -49,14 +49,14 @@ class ModulePackageRulesTest {
 
     @Test
     fun `the mapping turns hyphens into package segments`() {
-        assertEquals("io.github.mikejhill.activityworkbench.core.domain", packageFor("activity-workbench-core-domain"))
-        assertEquals("io.github.mikejhill.activityworkbench.platform.launcher", packageFor("activity-workbench-platform-launcher"))
+        assertEquals("io.github.mikejhill.intently.core.domain", packageFor("intently-core-domain"))
+        assertEquals("io.github.mikejhill.intently.platform.launcher", packageFor("intently-platform-launcher"))
     }
 
     private companion object {
-        const val MODULE_PREFIX = "activity-workbench-"
+        const val MODULE_PREFIX = "intently-"
         const val MIN_FILES = 60
-        const val ROOT_PACKAGE = "io.github.mikejhill.activityworkbench"
+        const val ROOT_PACKAGE = "io.github.mikejhill.intently"
 
         fun packageFor(module: String): String = ROOT_PACKAGE + "." + module.removePrefix(MODULE_PREFIX).replace('-', '.')
     }

@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.core.domain
+package io.github.mikejhill.intently.core.domain
 
 /** What happened when an intent was sent. */
 public sealed interface LaunchOutcome {
@@ -50,7 +50,7 @@ public enum class FailureReason(
     ),
     PERMISSION_DENIED(
         "Permission Denied",
-        "The component requires a permission Activity Workbench does not hold.",
+        "The component requires a permission Intently does not hold.",
     ),
     NOT_FOUND(
         "Nothing Handles This Intent",

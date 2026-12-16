@@ -8,14 +8,14 @@
         tools:ignore="QueryAllPackagesPermission" />
 
     <application
-        android:name=".WorkbenchApplication"
+        android:name=".IntentlyApplication"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher"
         android:supportsRtl="true"
-        android:theme="@style/Theme.ActivityWorkbench">
+        android:theme="@style/Theme.Intently">
 
         <activity
             android:name=".MainActivity"
@@ -34,9 +34,9 @@
             android:exported="true"
             android:noHistory="true"
             android:taskAffinity=""
-            android:theme="@style/Theme.ActivityWorkbench.Trampoline">
+            android:theme="@style/Theme.Intently.Trampoline">
             <intent-filter>
-                <action android:name="io.github.mikejhill.activityworkbench.action.LAUNCH" />
+                <action android:name="io.github.mikejhill.intently.action.LAUNCH" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
             <intent-filter>
@@ -44,7 +44,7 @@
                 <category android:name="android.intent.category.DEFAULT" />
                 <data
                     android:host="launch"
-                    android:scheme="activityworkbench" />
+                    android:scheme="intently" />
             </intent-filter>
         </activity>
     </application>

@@ -1,8 +1,8 @@
-package io.github.mikejhill.activityworkbench.platform.packages
+package io.github.mikejhill.intently.platform.packages
 
 import android.content.Intent
 import android.net.Uri
-import io.github.mikejhill.activityworkbench.core.domain.ComponentKind
+import io.github.mikejhill.intently.core.domain.ComponentKind
 
 /**
  * Android does not expose other apps' intent filters, so the scanner asks which components

@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.app.ui
+package io.github.mikejhill.intently.app.ui
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Build

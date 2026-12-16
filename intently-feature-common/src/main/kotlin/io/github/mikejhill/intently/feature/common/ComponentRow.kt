@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.feature.common
+package io.github.mikejhill.intently.feature.common
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.FlowRow
@@ -12,8 +12,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import io.github.mikejhill.activityworkbench.core.domain.AppComponent
-import io.github.mikejhill.activityworkbench.core.domain.ComponentKind
+import io.github.mikejhill.intently.core.domain.AppComponent
+import io.github.mikejhill.intently.core.domain.ComponentKind
 
 /** One indexed component: label, class, app, and badges for exported, launcher and permission. */
 @Composable

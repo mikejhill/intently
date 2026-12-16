@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.core.intent
+package io.github.mikejhill.intently.core.intent
 
 import kotlinx.serialization.Serializable
 

@@ -1,9 +1,9 @@
-package io.github.mikejhill.activityworkbench.core.testing
+package io.github.mikejhill.intently.core.testing
 
-import io.github.mikejhill.activityworkbench.core.domain.AppComponent
-import io.github.mikejhill.activityworkbench.core.domain.AppPackage
-import io.github.mikejhill.activityworkbench.core.domain.ComponentKind
-import io.github.mikejhill.activityworkbench.core.domain.IndexedPackage
+import io.github.mikejhill.intently.core.domain.AppComponent
+import io.github.mikejhill.intently.core.domain.AppPackage
+import io.github.mikejhill.intently.core.domain.ComponentKind
+import io.github.mikejhill.intently.core.domain.IndexedPackage
 
 /** Builders for test data with sensible defaults. */
 public object TestData {

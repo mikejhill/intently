@@ -1,15 +1,15 @@
-package io.github.mikejhill.activityworkbench.app
+package io.github.mikejhill.intently.app
 
 import android.app.Application
 import android.util.Log
-import io.github.mikejhill.activityworkbench.platform.packages.PackageChangeMonitor
+import io.github.mikejhill.intently.platform.packages.PackageChangeMonitor
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
 
 /** Builds the [AppContainer], refreshes the index on start and keeps it current while running. */
-class WorkbenchApplication : Application() {
+class IntentlyApplication : Application() {
     lateinit var container: AppContainer
         private set
 
@@ -28,10 +28,10 @@ class WorkbenchApplication : Application() {
     }
 
     private companion object {
-        const val TAG = "Workbench"
+        const val TAG = "Intently"
     }
 }
 
 /** The [AppContainer] of this process. */
 val android.content.Context.container: AppContainer
-    get() = (applicationContext as WorkbenchApplication).container
+    get() = (applicationContext as IntentlyApplication).container

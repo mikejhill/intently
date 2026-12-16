@@ -1,14 +1,14 @@
-package io.github.mikejhill.activityworkbench.feature.saved
+package io.github.mikejhill.intently.feature.saved
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import io.github.mikejhill.activityworkbench.core.application.LaunchHistory
-import io.github.mikejhill.activityworkbench.core.application.LaunchIntent
-import io.github.mikejhill.activityworkbench.core.application.SavedLaunchStore
-import io.github.mikejhill.activityworkbench.core.application.ShortcutPublisher
-import io.github.mikejhill.activityworkbench.core.domain.LaunchOutcome
-import io.github.mikejhill.activityworkbench.core.domain.LaunchRecord
-import io.github.mikejhill.activityworkbench.core.domain.SavedLaunch
+import io.github.mikejhill.intently.core.application.LaunchHistory
+import io.github.mikejhill.intently.core.application.LaunchIntent
+import io.github.mikejhill.intently.core.application.SavedLaunchStore
+import io.github.mikejhill.intently.core.application.ShortcutPublisher
+import io.github.mikejhill.intently.core.domain.LaunchOutcome
+import io.github.mikejhill.intently.core.domain.LaunchRecord
+import io.github.mikejhill.intently.core.domain.SavedLaunch
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow

@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.architecture.tests
+package io.github.mikejhill.intently.architecture.tests
 
 import com.lemonappdev.konsist.api.Konsist
 import com.lemonappdev.konsist.api.architecture.KoArchitectureCreator.assertArchitecture
@@ -8,7 +8,7 @@ import com.lemonappdev.konsist.api.verify.assertFalse
 import com.lemonappdev.konsist.api.verify.assertTrue
 import org.junit.jupiter.api.Test
 
-private const val ROOT = "io.github.mikejhill.activityworkbench"
+private const val ROOT = "io.github.mikejhill.intently"
 
 /**
  * The dependency rule, checked on source: inner layers never know about outer ones.

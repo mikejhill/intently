@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.platform.packages
+package io.github.mikejhill.intently.platform.packages
 
 import android.content.BroadcastReceiver
 import android.content.Context

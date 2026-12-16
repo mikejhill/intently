@@ -1,14 +1,14 @@
 plugins {
-    alias(libs.plugins.workbench.android.library)
-    alias(libs.plugins.workbench.android.compose)
+    alias(libs.plugins.intently.android.library)
+    alias(libs.plugins.intently.android.compose)
 }
 
 android {
-    namespace = "io.github.mikejhill.activityworkbench.feature.saved"
+    namespace = "io.github.mikejhill.intently.feature.saved"
 }
 
 dependencies {
-    implementation(projects.activityWorkbenchFeatureCommon)
+    implementation(projects.intentlyFeatureCommon)
 
-    testImplementation(projects.activityWorkbenchCoreTesting)
+    testImplementation(projects.intentlyCoreTesting)
 }

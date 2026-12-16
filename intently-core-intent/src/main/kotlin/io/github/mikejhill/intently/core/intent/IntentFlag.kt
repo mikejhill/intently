@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.core.intent
+package io.github.mikejhill.intently.core.intent
 
 /**
  * Named `Intent.FLAG_*` values the editor offers. Receiver flags reuse bits of activity flags,

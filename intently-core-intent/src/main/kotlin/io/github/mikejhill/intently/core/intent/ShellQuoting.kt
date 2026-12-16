@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.core.intent
+package io.github.mikejhill.intently.core.intent
 
 /** POSIX shell quoting and tokenizing for `am` command lines. */
 internal object ShellQuoting {

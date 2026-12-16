@@ -1,10 +1,10 @@
-package io.github.mikejhill.activityworkbench.core.application
+package io.github.mikejhill.intently.core.application
 
-import io.github.mikejhill.activityworkbench.core.domain.FailureReason
-import io.github.mikejhill.activityworkbench.core.domain.LaunchOutcome
-import io.github.mikejhill.activityworkbench.core.domain.LaunchRecord
-import io.github.mikejhill.activityworkbench.core.intent.IntentSpec
-import io.github.mikejhill.activityworkbench.core.intent.LaunchMode
+import io.github.mikejhill.intently.core.domain.FailureReason
+import io.github.mikejhill.intently.core.domain.LaunchOutcome
+import io.github.mikejhill.intently.core.domain.LaunchRecord
+import io.github.mikejhill.intently.core.intent.IntentSpec
+import io.github.mikejhill.intently.core.intent.LaunchMode
 import java.time.Clock
 
 /** Sends an intent, records it in the history and, for saved launches, updates their usage. */

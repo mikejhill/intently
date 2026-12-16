@@ -1,5 +1,5 @@
 pluginManagement {
-    includeBuild("activity-workbench-build-logic")
+    includeBuild("intently-build-logic")
     repositories {
         google()
         mavenCentral()
@@ -17,29 +17,29 @@ dependencyResolutionManagement {
 
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
-rootProject.name = "activity-workbench"
+rootProject.name = "intently"
 
 // Pure Kotlin layers.
-include(":activity-workbench-core-intent")
-include(":activity-workbench-core-catalogue")
-include(":activity-workbench-core-domain")
-include(":activity-workbench-core-application")
-include(":activity-workbench-core-testing")
+include(":intently-core-intent")
+include(":intently-core-catalogue")
+include(":intently-core-domain")
+include(":intently-core-application")
+include(":intently-core-testing")
 
 // Android adapters that implement application ports.
-include(":activity-workbench-data-storage")
-include(":activity-workbench-platform-packages")
-include(":activity-workbench-platform-launcher")
-include(":activity-workbench-platform-shortcuts")
+include(":intently-data-storage")
+include(":intently-platform-packages")
+include(":intently-platform-launcher")
+include(":intently-platform-shortcuts")
 
 // Presentation.
-include(":activity-workbench-feature-common")
-include(":activity-workbench-feature-browse")
-include(":activity-workbench-feature-editor")
-include(":activity-workbench-feature-saved")
+include(":intently-feature-common")
+include(":intently-feature-browse")
+include(":intently-feature-editor")
+include(":intently-feature-saved")
 
 // Composition root.
-include(":activity-workbench-app")
+include(":intently-app")
 
 // Cross-module architecture rules.
-include(":activity-workbench-architecture-tests")
+include(":intently-architecture-tests")

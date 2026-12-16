@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.core.intent
+package io.github.mikejhill.intently.core.intent
 
 /** Percent-encoding with the same rules as `android.net.Uri.encode`. */
 internal object UriEncoding {

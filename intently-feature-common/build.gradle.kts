@@ -1,13 +1,13 @@
 plugins {
-    alias(libs.plugins.workbench.android.library)
-    alias(libs.plugins.workbench.android.compose)
+    alias(libs.plugins.intently.android.library)
+    alias(libs.plugins.intently.android.compose)
 }
 
 android {
-    namespace = "io.github.mikejhill.activityworkbench.feature.common"
+    namespace = "io.github.mikejhill.intently.feature.common"
 }
 
 dependencies {
-    api(projects.activityWorkbenchCoreApplication)
+    api(projects.intentlyCoreApplication)
     implementation(libs.androidx.core.ktx)
 }

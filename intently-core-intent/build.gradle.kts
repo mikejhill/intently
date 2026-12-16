@@ -1,5 +1,5 @@
 plugins {
-    alias(libs.plugins.workbench.jvm.library)
+    alias(libs.plugins.intently.jvm.library)
     alias(libs.plugins.kotlin.serialization)
 }
 

@@ -1,6 +1,6 @@
-package io.github.mikejhill.activityworkbench.core.intent
+package io.github.mikejhill.intently.core.intent
 
-/** The extra types the workbench can type, store and send. [id] is the stable name used in JSON. */
+/** The extra types Intently can type, store and send. [id] is the stable name used in JSON. */
 public enum class ExtraType(
     public val id: String,
     public val label: String,

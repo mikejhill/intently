@@ -1,8 +1,8 @@
-package io.github.mikejhill.activityworkbench.core.application
+package io.github.mikejhill.intently.core.application
 
-import io.github.mikejhill.activityworkbench.core.testing.FakeComponentIndex
-import io.github.mikejhill.activityworkbench.core.testing.FakePackageScanner
-import io.github.mikejhill.activityworkbench.core.testing.TestData.indexedPackage
+import io.github.mikejhill.intently.core.testing.FakeComponentIndex
+import io.github.mikejhill.intently.core.testing.FakePackageScanner
+import io.github.mikejhill.intently.core.testing.TestData.indexedPackage
 import kotlinx.coroutines.test.runTest
 import kotlin.test.Test
 import kotlin.test.assertEquals

@@ -1,7 +1,7 @@
-package io.github.mikejhill.activityworkbench.core.testing
+package io.github.mikejhill.intently.core.testing
 
-import io.github.mikejhill.activityworkbench.core.application.ShortcutPublisher
-import io.github.mikejhill.activityworkbench.core.domain.SavedLaunch
+import io.github.mikejhill.intently.core.application.ShortcutPublisher
+import io.github.mikejhill.intently.core.domain.SavedLaunch
 
 /** A [ShortcutPublisher] that records pin requests. */
 public class FakeShortcutPublisher(

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/mikejhill/activity-workbench/catalogue/schema/catalogue.schema.json",
-  "title": "Activity Workbench Catalogue File",
+  "$id": "https://github.com/mikejhill/intently/catalogue/schema/catalogue.schema.json",
+  "title": "Intently Catalogue File",
   "description": "Known screens and actions. Each entry describes one intent and the extras it takes.",
   "type": "object",
   "required": ["schemaVersion", "entries"],

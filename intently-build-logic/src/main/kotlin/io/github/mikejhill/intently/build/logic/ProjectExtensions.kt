@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.build.logic
+package io.github.mikejhill.intently.build.logic
 
 import dev.detekt.gradle.extensions.DetektExtension
 import org.gradle.api.Project

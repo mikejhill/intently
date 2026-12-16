@@ -1,10 +1,10 @@
-package io.github.mikejhill.activityworkbench.feature.editor
+package io.github.mikejhill.intently.feature.editor
 
-import io.github.mikejhill.activityworkbench.core.intent.AmCommandParser
-import io.github.mikejhill.activityworkbench.core.intent.IntentSpec
-import io.github.mikejhill.activityworkbench.core.intent.IntentSpecJson
-import io.github.mikejhill.activityworkbench.core.intent.IntentUriCodec
-import io.github.mikejhill.activityworkbench.core.intent.LaunchMode
+import io.github.mikejhill.intently.core.intent.AmCommandParser
+import io.github.mikejhill.intently.core.intent.IntentSpec
+import io.github.mikejhill.intently.core.intent.IntentSpecJson
+import io.github.mikejhill.intently.core.intent.IntentUriCodec
+import io.github.mikejhill.intently.core.intent.LaunchMode
 
 /** Reads pasted text as an `adb`/`am` command, intent JSON, or an intent URI. */
 public object IntentImport {

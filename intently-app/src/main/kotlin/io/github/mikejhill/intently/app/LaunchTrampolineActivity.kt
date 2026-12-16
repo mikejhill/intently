@@ -1,16 +1,16 @@
-package io.github.mikejhill.activityworkbench.app
+package io.github.mikejhill.intently.app
 
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.lifecycle.lifecycleScope
-import io.github.mikejhill.activityworkbench.core.domain.FailureReason
-import io.github.mikejhill.activityworkbench.core.domain.LaunchOutcome
-import io.github.mikejhill.activityworkbench.core.intent.IntentUriCodec
-import io.github.mikejhill.activityworkbench.core.intent.IntentUriException
-import io.github.mikejhill.activityworkbench.core.intent.LaunchMode
-import io.github.mikejhill.activityworkbench.platform.shortcuts.TrampolineContract
+import io.github.mikejhill.intently.core.domain.FailureReason
+import io.github.mikejhill.intently.core.domain.LaunchOutcome
+import io.github.mikejhill.intently.core.intent.IntentUriCodec
+import io.github.mikejhill.intently.core.intent.IntentUriException
+import io.github.mikejhill.intently.core.intent.LaunchMode
+import io.github.mikejhill.intently.platform.shortcuts.TrampolineContract
 import kotlinx.coroutines.launch
 
 /**
@@ -69,7 +69,7 @@ class LaunchTrampolineActivity : ComponentActivity() {
         if (spec.component?.packageName == packageName || spec.packageName == packageName) {
             return LaunchOutcome.Failed(
                 FailureReason.SECURITY,
-                "The trampoline does not open Activity Workbench's own components.",
+                "The trampoline does not open Intently's own components.",
             )
         }
         val mode =

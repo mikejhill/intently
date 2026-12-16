@@ -1,11 +1,11 @@
 plugins {
-    alias(libs.plugins.workbench.jvm.library)
+    alias(libs.plugins.intently.jvm.library)
 }
 
 dependencies {
-    api(projects.activityWorkbenchCoreDomain)
-    api(projects.activityWorkbenchCoreCatalogue)
+    api(projects.intentlyCoreDomain)
+    api(projects.intentlyCoreCatalogue)
     api(libs.kotlinx.coroutines.core)
 
-    testImplementation(projects.activityWorkbenchCoreTesting)
+    testImplementation(projects.intentlyCoreTesting)
 }

@@ -1,11 +1,11 @@
-package io.github.mikejhill.activityworkbench.platform.launcher
+package io.github.mikejhill.intently.platform.launcher
 
 import android.content.Intent
 import android.os.Bundle
 import androidx.core.net.toUri
-import io.github.mikejhill.activityworkbench.core.intent.Extra
-import io.github.mikejhill.activityworkbench.core.intent.ExtraValue
-import io.github.mikejhill.activityworkbench.core.intent.IntentSpec
+import io.github.mikejhill.intently.core.intent.Extra
+import io.github.mikejhill.intently.core.intent.ExtraValue
+import io.github.mikejhill.intently.core.intent.IntentSpec
 import android.content.ComponentName as AndroidComponentName
 
 /** Converts between [IntentSpec] and the framework [Intent]. */

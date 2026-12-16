@@ -1,12 +1,12 @@
-package io.github.mikejhill.activityworkbench.data.storage
+package io.github.mikejhill.intently.data.storage
 
-import io.github.mikejhill.activityworkbench.core.domain.AppComponent
-import io.github.mikejhill.activityworkbench.core.domain.AppPackage
-import io.github.mikejhill.activityworkbench.core.domain.ComponentKind
-import io.github.mikejhill.activityworkbench.core.domain.LaunchRecord
-import io.github.mikejhill.activityworkbench.core.domain.SavedLaunch
-import io.github.mikejhill.activityworkbench.core.intent.IntentSpecJson
-import io.github.mikejhill.activityworkbench.core.intent.LaunchMode
+import io.github.mikejhill.intently.core.domain.AppComponent
+import io.github.mikejhill.intently.core.domain.AppPackage
+import io.github.mikejhill.intently.core.domain.ComponentKind
+import io.github.mikejhill.intently.core.domain.LaunchRecord
+import io.github.mikejhill.intently.core.domain.SavedLaunch
+import io.github.mikejhill.intently.core.intent.IntentSpecJson
+import io.github.mikejhill.intently.core.intent.LaunchMode
 import java.time.Instant
 
 private const val SEPARATOR = "\n"

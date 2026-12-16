@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.core.intent
+package io.github.mikejhill.intently.core.intent
 
 /**
  * Reads and writes the `intent:` URI form produced by `Intent.toUri(Intent.URI_INTENT_SCHEME)`

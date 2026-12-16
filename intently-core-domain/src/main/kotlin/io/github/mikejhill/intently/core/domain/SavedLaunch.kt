@@ -1,7 +1,7 @@
-package io.github.mikejhill.activityworkbench.core.domain
+package io.github.mikejhill.intently.core.domain
 
-import io.github.mikejhill.activityworkbench.core.intent.IntentSpec
-import io.github.mikejhill.activityworkbench.core.intent.LaunchMode
+import io.github.mikejhill.intently.core.intent.IntentSpec
+import io.github.mikejhill.intently.core.intent.LaunchMode
 import java.time.Instant
 
 /** A named intent the user kept, to launch again, pin or call from automation apps. */

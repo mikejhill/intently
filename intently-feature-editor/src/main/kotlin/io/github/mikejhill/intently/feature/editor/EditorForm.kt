@@ -1,11 +1,11 @@
-package io.github.mikejhill.activityworkbench.feature.editor
+package io.github.mikejhill.intently.feature.editor
 
-import io.github.mikejhill.activityworkbench.core.intent.ComponentName
-import io.github.mikejhill.activityworkbench.core.intent.Extra
-import io.github.mikejhill.activityworkbench.core.intent.ExtraParseResult
-import io.github.mikejhill.activityworkbench.core.intent.ExtraType
-import io.github.mikejhill.activityworkbench.core.intent.IntentSpec
-import io.github.mikejhill.activityworkbench.core.intent.LaunchMode
+import io.github.mikejhill.intently.core.intent.ComponentName
+import io.github.mikejhill.intently.core.intent.Extra
+import io.github.mikejhill.intently.core.intent.ExtraParseResult
+import io.github.mikejhill.intently.core.intent.ExtraType
+import io.github.mikejhill.intently.core.intent.IntentSpec
+import io.github.mikejhill.intently.core.intent.LaunchMode
 
 /** One extra as typed in the editor; [text] is parsed as [type] only when the intent is built. */
 public data class ExtraField(

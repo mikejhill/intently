@@ -1,23 +1,23 @@
-package io.github.mikejhill.activityworkbench.data.storage
+package io.github.mikejhill.intently.data.storage
 
 import androidx.sqlite.db.SimpleSQLiteQuery
-import io.github.mikejhill.activityworkbench.core.application.ComponentIndex
-import io.github.mikejhill.activityworkbench.core.application.LaunchHistory
-import io.github.mikejhill.activityworkbench.core.application.SavedLaunchStore
-import io.github.mikejhill.activityworkbench.core.domain.AppComponent
-import io.github.mikejhill.activityworkbench.core.domain.AppPackage
-import io.github.mikejhill.activityworkbench.core.domain.AppScope
-import io.github.mikejhill.activityworkbench.core.domain.ComponentQuery
-import io.github.mikejhill.activityworkbench.core.domain.IndexedPackage
-import io.github.mikejhill.activityworkbench.core.domain.LaunchRecord
-import io.github.mikejhill.activityworkbench.core.domain.PackageStamp
-import io.github.mikejhill.activityworkbench.core.domain.SavedLaunch
+import io.github.mikejhill.intently.core.application.ComponentIndex
+import io.github.mikejhill.intently.core.application.LaunchHistory
+import io.github.mikejhill.intently.core.application.SavedLaunchStore
+import io.github.mikejhill.intently.core.domain.AppComponent
+import io.github.mikejhill.intently.core.domain.AppPackage
+import io.github.mikejhill.intently.core.domain.AppScope
+import io.github.mikejhill.intently.core.domain.ComponentQuery
+import io.github.mikejhill.intently.core.domain.IndexedPackage
+import io.github.mikejhill.intently.core.domain.LaunchRecord
+import io.github.mikejhill.intently.core.domain.PackageStamp
+import io.github.mikejhill.intently.core.domain.SavedLaunch
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 
 /** [ComponentIndex] backed by Room. */
 public class RoomComponentIndex(
-    database: WorkbenchDatabase,
+    database: IntentlyDatabase,
 ) : ComponentIndex {
     private val dao = database.indexDao()
 
@@ -77,7 +77,7 @@ public class RoomComponentIndex(
 
 /** [SavedLaunchStore] backed by Room. */
 public class RoomSavedLaunchStore(
-    database: WorkbenchDatabase,
+    database: IntentlyDatabase,
 ) : SavedLaunchStore {
     private val dao = database.savedLaunchDao()
 
@@ -94,7 +94,7 @@ public class RoomSavedLaunchStore(
 
 /** [LaunchHistory] backed by Room. Keeps the newest [keep] records. */
 public class RoomLaunchHistory(
-    database: WorkbenchDatabase,
+    database: IntentlyDatabase,
     private val keep: Int = DEFAULT_KEEP,
 ) : LaunchHistory {
     private val dao = database.launchHistoryDao()

@@ -1,6 +1,6 @@
-package io.github.mikejhill.activityworkbench.core.domain
+package io.github.mikejhill.intently.core.domain
 
-import io.github.mikejhill.activityworkbench.core.intent.ComponentName
+import io.github.mikejhill.intently.core.intent.ComponentName
 
 /** The four kinds of component an app can declare in its manifest. */
 public enum class ComponentKind(

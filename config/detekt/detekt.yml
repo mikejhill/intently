@@ -39,7 +39,7 @@ comments:
   # Public API in library modules must explain itself.
   UndocumentedPublicClass:
     active: true
-    excludes: ['**/test/**', '**/androidTest/**', '**/jmh/**', '**/activity-workbench-app/**']
+    excludes: ['**/test/**', '**/androidTest/**', '**/jmh/**', '**/intently-app/**']
   UndocumentedPublicFunction:
     active: true
-    excludes: ['**/test/**', '**/androidTest/**', '**/jmh/**', '**/activity-workbench-app/**']
+    excludes: ['**/test/**', '**/androidTest/**', '**/jmh/**', '**/intently-app/**']

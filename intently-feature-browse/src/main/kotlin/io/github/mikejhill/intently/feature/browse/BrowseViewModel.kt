@@ -1,20 +1,20 @@
-package io.github.mikejhill.activityworkbench.feature.browse
+package io.github.mikejhill.intently.feature.browse
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import io.github.mikejhill.activityworkbench.core.application.ComponentIndex
-import io.github.mikejhill.activityworkbench.core.application.LaunchIntent
-import io.github.mikejhill.activityworkbench.core.application.RefreshIndex
-import io.github.mikejhill.activityworkbench.core.application.SearchResults
-import io.github.mikejhill.activityworkbench.core.application.SearchWorkbench
-import io.github.mikejhill.activityworkbench.core.catalogue.CatalogueEntry
-import io.github.mikejhill.activityworkbench.core.domain.AppComponent
-import io.github.mikejhill.activityworkbench.core.domain.AppScope
-import io.github.mikejhill.activityworkbench.core.domain.ComponentKind
-import io.github.mikejhill.activityworkbench.core.domain.ComponentQuery
-import io.github.mikejhill.activityworkbench.core.domain.LaunchOutcome
-import io.github.mikejhill.activityworkbench.core.intent.IntentSpec
-import io.github.mikejhill.activityworkbench.core.intent.LaunchMode
+import io.github.mikejhill.intently.core.application.ComponentIndex
+import io.github.mikejhill.intently.core.application.LaunchIntent
+import io.github.mikejhill.intently.core.application.RefreshIndex
+import io.github.mikejhill.intently.core.application.SearchComponents
+import io.github.mikejhill.intently.core.application.SearchResults
+import io.github.mikejhill.intently.core.catalogue.CatalogueEntry
+import io.github.mikejhill.intently.core.domain.AppComponent
+import io.github.mikejhill.intently.core.domain.AppScope
+import io.github.mikejhill.intently.core.domain.ComponentKind
+import io.github.mikejhill.intently.core.domain.ComponentQuery
+import io.github.mikejhill.intently.core.domain.LaunchOutcome
+import io.github.mikejhill.intently.core.intent.IntentSpec
+import io.github.mikejhill.intently.core.intent.LaunchMode
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.FlowPreview
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -29,7 +29,7 @@ import kotlinx.coroutines.launch
 
 /** Search across indexed components and the catalogue, and launch from the results. */
 public class BrowseViewModel(
-    private val search: SearchWorkbench,
+    private val search: SearchComponents,
     index: ComponentIndex,
     private val refresh: RefreshIndex,
     private val launch: LaunchIntent,

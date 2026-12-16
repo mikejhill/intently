@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.feature.common
+package io.github.mikejhill.intently.feature.common
 
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape

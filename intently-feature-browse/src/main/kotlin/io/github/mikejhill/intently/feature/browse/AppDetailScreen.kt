@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.feature.browse
+package io.github.mikejhill.intently.feature.browse
 
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.clickable
@@ -38,16 +38,16 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import io.github.mikejhill.activityworkbench.core.domain.AppComponent
-import io.github.mikejhill.activityworkbench.core.domain.AppPackage
-import io.github.mikejhill.activityworkbench.core.domain.ComponentKind
-import io.github.mikejhill.activityworkbench.core.domain.LaunchOutcome
-import io.github.mikejhill.activityworkbench.core.intent.IntentSpec
-import io.github.mikejhill.activityworkbench.core.intent.LaunchMode
-import io.github.mikejhill.activityworkbench.feature.common.AppIcon
-import io.github.mikejhill.activityworkbench.feature.common.ComponentBadges
-import io.github.mikejhill.activityworkbench.feature.common.OutcomeCard
-import io.github.mikejhill.activityworkbench.feature.common.rememberCopyText
+import io.github.mikejhill.intently.core.domain.AppComponent
+import io.github.mikejhill.intently.core.domain.AppPackage
+import io.github.mikejhill.intently.core.domain.ComponentKind
+import io.github.mikejhill.intently.core.domain.LaunchOutcome
+import io.github.mikejhill.intently.core.intent.IntentSpec
+import io.github.mikejhill.intently.core.intent.LaunchMode
+import io.github.mikejhill.intently.feature.common.AppIcon
+import io.github.mikejhill.intently.feature.common.ComponentBadges
+import io.github.mikejhill.intently.feature.common.OutcomeCard
+import io.github.mikejhill.intently.feature.common.rememberCopyText
 import java.time.Instant
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter

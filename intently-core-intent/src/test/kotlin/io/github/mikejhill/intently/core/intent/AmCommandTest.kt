@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.core.intent
+package io.github.mikejhill.intently.core.intent
 
 import org.junit.jupiter.api.Test
 import org.junit.jupiter.api.assertThrows

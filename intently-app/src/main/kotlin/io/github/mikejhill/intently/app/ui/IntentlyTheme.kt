@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.app.ui
+package io.github.mikejhill.intently.app.ui
 
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
@@ -9,7 +9,7 @@ import androidx.compose.ui.platform.LocalContext
 
 /** Material 3 with the wallpaper's dynamic colours (always available from API 31). */
 @Composable
-fun WorkbenchTheme(content: @Composable () -> Unit) {
+fun IntentlyTheme(content: @Composable () -> Unit) {
     val context = LocalContext.current
     val scheme = if (isSystemInDarkTheme()) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
     MaterialTheme(colorScheme = scheme, content = content)

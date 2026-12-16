@@ -1,11 +1,11 @@
-package io.github.mikejhill.activityworkbench.core.catalogue
+package io.github.mikejhill.intently.core.catalogue
 
-import io.github.mikejhill.activityworkbench.core.intent.ComponentName
-import io.github.mikejhill.activityworkbench.core.intent.Extra
-import io.github.mikejhill.activityworkbench.core.intent.ExtraParseResult
-import io.github.mikejhill.activityworkbench.core.intent.ExtraType
-import io.github.mikejhill.activityworkbench.core.intent.IntentSpec
-import io.github.mikejhill.activityworkbench.core.intent.LaunchMode
+import io.github.mikejhill.intently.core.intent.ComponentName
+import io.github.mikejhill.intently.core.intent.Extra
+import io.github.mikejhill.intently.core.intent.ExtraParseResult
+import io.github.mikejhill.intently.core.intent.ExtraType
+import io.github.mikejhill.intently.core.intent.IntentSpec
+import io.github.mikejhill.intently.core.intent.LaunchMode
 
 /** A known screen or action, contributed to the community catalogue. Built only through [CatalogueParser]. */
 public data class CatalogueEntry(

@@ -1,7 +1,7 @@
 # Architecture
 
-Activity Workbench follows ports and adapters around pure Kotlin core modules. The
-`activity-workbench-architecture-tests` module checks these rules on every build.
+Intently follows ports and adapters around pure Kotlin core modules. The
+`intently-architecture-tests` module checks these rules on every build.
 
 ## Layers
 
@@ -14,8 +14,8 @@ Activity Workbench follows ports and adapters around pure Kotlin core modules. T
 | Features | `feature-*` | Application, domain, and intent model |
 | Composition root | `app` | Everything |
 
-Every module's package is derived from its name: `activity-workbench-core-intent` owns
-`io.github.mikejhill.activityworkbench.core.intent`.
+Every module's package is derived from its name: `intently-core-intent` owns
+`io.github.mikejhill.intently.core.intent`.
 
 ## Decisions
 

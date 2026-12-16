@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.feature.editor
+package io.github.mikejhill.intently.feature.editor
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -21,8 +21,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
-import io.github.mikejhill.activityworkbench.core.intent.IntentFlag
-import io.github.mikejhill.activityworkbench.core.intent.LaunchMode
+import io.github.mikejhill.intently.core.intent.IntentFlag
+import io.github.mikejhill.intently.core.intent.LaunchMode
 
 /** Asks for text to import; [onImport] returns an error message or null. */
 @Composable

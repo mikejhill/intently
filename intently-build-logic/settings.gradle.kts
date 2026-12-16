@@ -11,4 +11,4 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "activity-workbench-build-logic"
+rootProject.name = "intently-build-logic"

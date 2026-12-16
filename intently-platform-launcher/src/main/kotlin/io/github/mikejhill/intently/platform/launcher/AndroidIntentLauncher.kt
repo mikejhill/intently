@@ -1,4 +1,4 @@
-package io.github.mikejhill.activityworkbench.platform.launcher
+package io.github.mikejhill.intently.platform.launcher
 
 import android.content.ActivityNotFoundException
 import android.content.Context
@@ -7,11 +7,11 @@ import android.content.pm.ComponentInfo
 import android.content.pm.PackageManager
 import android.os.Build
 import android.util.Log
-import io.github.mikejhill.activityworkbench.core.application.IntentLauncher
-import io.github.mikejhill.activityworkbench.core.domain.FailureReason
-import io.github.mikejhill.activityworkbench.core.domain.LaunchOutcome
-import io.github.mikejhill.activityworkbench.core.intent.IntentSpec
-import io.github.mikejhill.activityworkbench.core.intent.LaunchMode
+import io.github.mikejhill.intently.core.application.IntentLauncher
+import io.github.mikejhill.intently.core.domain.FailureReason
+import io.github.mikejhill.intently.core.domain.LaunchOutcome
+import io.github.mikejhill.intently.core.intent.IntentSpec
+import io.github.mikejhill.intently.core.intent.LaunchMode
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import android.content.ComponentName as AndroidComponentName
