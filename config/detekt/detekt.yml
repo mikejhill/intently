@@ -1,0 +1,45 @@
+# Builds on detekt's default rule set (buildUponDefaultConfig = true). Only deliberate
+# deviations from the defaults are listed here, each with its reason.
+
+style:
+  MagicNumber:
+    # Tests and Compose layout values are clearer inline than as named constants; enum entries
+    # are themselves the names for their constructor values.
+    excludes: ['**/test/**', '**/androidTest/**', '**/jmh/**', '**/ui/**']
+    ignoreEnums: true
+  MaxLineLength:
+    # ktlint owns line length (see .editorconfig); one tool per concern avoids conflicting limits.
+    active: false
+  ReturnCount:
+    # Early-return guard clauses are clearer than nesting.
+    excludeGuardClauses: true
+  ForbiddenComment:
+    active: true
+
+naming:
+  FunctionNaming:
+    # Composables are PascalCase by Compose convention; backticked test names are readable sentences.
+    ignoreAnnotated: ['Composable']
+    excludes: ['**/test/**', '**/androidTest/**']
+  MatchingDeclarationName:
+    active: true
+
+complexity:
+  LongParameterList:
+    ignoreDefaultParameters: true
+    ignoreAnnotated: ['Composable']
+  TooManyFunctions:
+    excludes: ['**/test/**', '**/androidTest/**']
+    ignorePrivate: true
+  LongMethod:
+    ignoreAnnotated: ['Composable']
+    excludes: ['**/test/**', '**/androidTest/**']
+
+comments:
+  # Public API in library modules must explain itself.
+  UndocumentedPublicClass:
+    active: true
+    excludes: ['**/test/**', '**/androidTest/**', '**/jmh/**', '**/activity-workbench-app/**']
+  UndocumentedPublicFunction:
+    active: true
+    excludes: ['**/test/**', '**/androidTest/**', '**/jmh/**', '**/activity-workbench-app/**']
