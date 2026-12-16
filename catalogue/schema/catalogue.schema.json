@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mikejhill/activity-workbench/catalogue/schema/catalogue.schema.json",
+  "title": "Activity Workbench Catalogue File",
+  "description": "Known screens and actions. Each entry describes one intent and the extras it takes.",
+  "type": "object",
+  "required": ["schemaVersion", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": 1 },
+    "entries": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/entry" }
+    }
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "required": ["id", "label"],
+      "anyOf": [{ "required": ["action"] }, { "required": ["component"] }],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "description": "Unique across the whole catalogue. Usually the action, or oem.component for component entries.",
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.$-]+$"
+        },
+        "label": { "description": "Title Case name shown in search.", "type": "string", "minLength": 1 },
+        "description": { "description": "One or two sentences: what the screen does and any caveats.", "type": "string" },
+        "action": { "description": "Intent action, such as android.settings.WIFI_SETTINGS.", "type": "string" },
+        "component": {
+          "description": "Explicit component as package/Class or package/.Class.",
+          "type": "string",
+          "pattern": "^[^/]+/.+$"
+        },
+        "data": { "description": "Data URI. Use package:{package} style placeholders only in descriptions, not here.", "type": "string" },
+        "type": { "description": "MIME type.", "type": "string" },
+        "categories": { "type": "array", "items": { "type": "string" } },
+        "extras": { "type": "array", "items": { "$ref": "#/$defs/extra" } },
+        "mode": {
+          "description": "How the intent is sent.",
+          "enum": ["start_activity", "start_activity_for_result", "send_broadcast", "start_service"],
+          "default": "start_activity"
+        },
+        "oem": {
+          "description": "aosp for platform screens that exist everywhere; otherwise the lowercase manufacturer (samsung, google).",
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$",
+          "default": "aosp"
+        },
+        "minSdk": { "description": "Lowest API level it works on.", "type": "integer", "minimum": 1 },
+        "maxSdk": { "description": "Highest API level it works on.", "type": "integer", "minimum": 1 },
+        "verified": {
+          "description": "True only after someone launched it successfully on a real device in the stated range.",
+          "type": "boolean",
+          "default": false
+        },
+        "tags": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "extra": {
+      "type": "object",
+      "required": ["key", "type"],
+      "additionalProperties": false,
+      "properties": {
+        "key": { "type": "string", "minLength": 1 },
+        "type": {
+          "enum": ["string", "int", "long", "boolean", "float", "double", "uri", "string_array", "byte", "short", "char"]
+        },
+        "description": { "type": "string" },
+        "required": { "type": "boolean", "default": false },
+        "example": { "description": "A valid value, prefilled in the editor.", "type": "string" }
+      }
+    }
+  }
+}

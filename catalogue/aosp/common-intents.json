@@ -1,0 +1,163 @@
+{
+  "$schema": "../schema/catalogue.schema.json",
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "android.intent.action.DIAL",
+      "label": "Phone Dialer",
+      "description": "Opens the dialer with a number filled in; it does not call.",
+      "action": "android.intent.action.DIAL",
+      "data": "tel:5550100",
+      "tags": [
+        "intent",
+        "phone"
+      ]
+    },
+    {
+      "id": "android.intent.action.SENDTO.mailto",
+      "label": "Compose Email",
+      "description": "Opens an email app addressed to the mailto: recipient.",
+      "action": "android.intent.action.SENDTO",
+      "data": "mailto:someone@example.com",
+      "extras": [
+        {
+          "key": "android.intent.extra.SUBJECT",
+          "type": "string",
+          "example": "Hello"
+        },
+        {
+          "key": "android.intent.extra.TEXT",
+          "type": "string",
+          "description": "Body text."
+        }
+      ],
+      "tags": [
+        "intent",
+        "share"
+      ]
+    },
+    {
+      "id": "android.intent.action.SEND.text",
+      "label": "Share Text",
+      "description": "The system share sheet for plain text.",
+      "action": "android.intent.action.SEND",
+      "type": "text/plain",
+      "extras": [
+        {
+          "key": "android.intent.extra.TEXT",
+          "type": "string",
+          "required": true,
+          "example": "Shared from Activity Workbench"
+        }
+      ],
+      "tags": [
+        "intent",
+        "share"
+      ]
+    },
+    {
+      "id": "android.intent.action.VIEW.geo",
+      "label": "Show Location on Map",
+      "action": "android.intent.action.VIEW",
+      "data": "geo:0,0?q=Eiffel+Tower",
+      "tags": [
+        "intent",
+        "maps"
+      ]
+    },
+    {
+      "id": "android.intent.action.WEB_SEARCH",
+      "label": "Web Search",
+      "action": "android.intent.action.WEB_SEARCH",
+      "extras": [
+        {
+          "key": "query",
+          "type": "string",
+          "required": true,
+          "example": "android intents"
+        }
+      ],
+      "tags": [
+        "intent",
+        "search"
+      ]
+    },
+    {
+      "id": "android.intent.action.SHOW_ALARMS",
+      "label": "Show Alarms",
+      "description": "The clock app's alarm list.",
+      "action": "android.intent.action.SHOW_ALARMS",
+      "tags": [
+        "intent",
+        "clock"
+      ]
+    },
+    {
+      "id": "android.intent.action.POWER_USAGE_SUMMARY",
+      "label": "Battery Usage",
+      "action": "android.intent.action.POWER_USAGE_SUMMARY",
+      "tags": [
+        "intent",
+        "battery"
+      ]
+    },
+    {
+      "id": "android.intent.action.VOICE_COMMAND",
+      "label": "Voice Command",
+      "description": "Starts the default voice assistant.",
+      "action": "android.intent.action.VOICE_COMMAND",
+      "tags": [
+        "intent",
+        "assistant"
+      ]
+    },
+    {
+      "id": "android.media.action.IMAGE_CAPTURE",
+      "label": "Take a Photo",
+      "description": "Camera capture for a result; without an output URI the result holds a small thumbnail.",
+      "action": "android.media.action.IMAGE_CAPTURE",
+      "mode": "start_activity_for_result",
+      "tags": [
+        "intent",
+        "camera",
+        "result"
+      ]
+    },
+    {
+      "id": "android.intent.action.GET_CONTENT",
+      "label": "Pick a File",
+      "description": "The system file picker; the result's data is the chosen content URI.",
+      "action": "android.intent.action.GET_CONTENT",
+      "type": "*/*",
+      "categories": [
+        "android.intent.category.OPENABLE"
+      ],
+      "mode": "start_activity_for_result",
+      "tags": [
+        "intent",
+        "files",
+        "result"
+      ]
+    },
+    {
+      "id": "android.speech.action.RECOGNIZE_SPEECH",
+      "label": "Speech Recognition",
+      "description": "Listens once; the result extras hold the recognised text.",
+      "action": "android.speech.action.RECOGNIZE_SPEECH",
+      "mode": "start_activity_for_result",
+      "extras": [
+        {
+          "key": "android.speech.extra.LANGUAGE_MODEL",
+          "type": "string",
+          "required": true,
+          "example": "free_form"
+        }
+      ],
+      "tags": [
+        "intent",
+        "speech",
+        "result"
+      ]
+    }
+  ]
+}

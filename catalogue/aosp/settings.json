@@ -1,0 +1,668 @@
+{
+  "$schema": "../schema/catalogue.schema.json",
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "android.settings.SETTINGS",
+      "label": "Settings Home",
+      "description": "The top level of the Settings app.",
+      "action": "android.settings.SETTINGS",
+      "tags": [
+        "settings"
+      ]
+    },
+    {
+      "id": "android.settings.WIFI_SETTINGS",
+      "label": "Wi-Fi Settings",
+      "description": "The Wi-Fi network list.",
+      "action": "android.settings.WIFI_SETTINGS",
+      "tags": [
+        "settings",
+        "network"
+      ]
+    },
+    {
+      "id": "android.settings.WIFI_IP_SETTINGS",
+      "label": "Wi-Fi Advanced Settings",
+      "description": "Advanced Wi-Fi options; many devices redirect to the Wi-Fi list.",
+      "action": "android.settings.WIFI_IP_SETTINGS",
+      "tags": [
+        "settings",
+        "network"
+      ]
+    },
+    {
+      "id": "android.settings.WIRELESS_SETTINGS",
+      "label": "Network and Internet",
+      "description": "Wireless and network settings.",
+      "action": "android.settings.WIRELESS_SETTINGS",
+      "tags": [
+        "settings",
+        "network"
+      ]
+    },
+    {
+      "id": "android.settings.AIRPLANE_MODE_SETTINGS",
+      "label": "Airplane Mode Settings",
+      "action": "android.settings.AIRPLANE_MODE_SETTINGS",
+      "tags": [
+        "settings",
+        "network"
+      ]
+    },
+    {
+      "id": "android.settings.BLUETOOTH_SETTINGS",
+      "label": "Bluetooth Settings",
+      "description": "Paired and available Bluetooth devices.",
+      "action": "android.settings.BLUETOOTH_SETTINGS",
+      "tags": [
+        "settings",
+        "network"
+      ]
+    },
+    {
+      "id": "android.settings.NFC_SETTINGS",
+      "label": "NFC Settings",
+      "action": "android.settings.NFC_SETTINGS",
+      "tags": [
+        "settings",
+        "network"
+      ]
+    },
+    {
+      "id": "android.settings.DATA_ROAMING_SETTINGS",
+      "label": "Mobile Network Settings",
+      "description": "Mobile data and roaming options.",
+      "action": "android.settings.DATA_ROAMING_SETTINGS",
+      "tags": [
+        "settings",
+        "network"
+      ]
+    },
+    {
+      "id": "android.settings.NETWORK_OPERATOR_SETTINGS",
+      "label": "Network Operators",
+      "description": "Choose a mobile network operator.",
+      "action": "android.settings.NETWORK_OPERATOR_SETTINGS",
+      "tags": [
+        "settings",
+        "network"
+      ]
+    },
+    {
+      "id": "android.settings.APN_SETTINGS",
+      "label": "Access Point Names",
+      "action": "android.settings.APN_SETTINGS",
+      "tags": [
+        "settings",
+        "network"
+      ]
+    },
+    {
+      "id": "android.settings.VPN_SETTINGS",
+      "label": "VPN Settings",
+      "action": "android.settings.VPN_SETTINGS",
+      "tags": [
+        "settings",
+        "network"
+      ]
+    },
+    {
+      "id": "android.settings.DATA_USAGE_SETTINGS",
+      "label": "Data Usage",
+      "action": "android.settings.DATA_USAGE_SETTINGS",
+      "tags": [
+        "settings",
+        "network"
+      ]
+    },
+    {
+      "id": "android.settings.CAST_SETTINGS",
+      "label": "Cast Settings",
+      "description": "Screen casting targets.",
+      "action": "android.settings.CAST_SETTINGS",
+      "tags": [
+        "settings",
+        "display"
+      ]
+    },
+    {
+      "id": "android.settings.DISPLAY_SETTINGS",
+      "label": "Display Settings",
+      "action": "android.settings.DISPLAY_SETTINGS",
+      "tags": [
+        "settings",
+        "display"
+      ]
+    },
+    {
+      "id": "android.settings.NIGHT_DISPLAY_SETTINGS",
+      "label": "Night Light Settings",
+      "description": "Night light or eye comfort shield.",
+      "action": "android.settings.NIGHT_DISPLAY_SETTINGS",
+      "tags": [
+        "settings",
+        "display"
+      ]
+    },
+    {
+      "id": "android.settings.DREAM_SETTINGS",
+      "label": "Screen Saver Settings",
+      "action": "android.settings.DREAM_SETTINGS",
+      "tags": [
+        "settings",
+        "display"
+      ]
+    },
+    {
+      "id": "android.settings.SOUND_SETTINGS",
+      "label": "Sound Settings",
+      "action": "android.settings.SOUND_SETTINGS",
+      "tags": [
+        "settings",
+        "sound"
+      ]
+    },
+    {
+      "id": "android.settings.ZEN_MODE_PRIORITY_SETTINGS",
+      "label": "Do Not Disturb Settings",
+      "action": "android.settings.ZEN_MODE_PRIORITY_SETTINGS",
+      "tags": [
+        "settings",
+        "sound"
+      ]
+    },
+    {
+      "id": "android.settings.DATE_SETTINGS",
+      "label": "Date and Time Settings",
+      "action": "android.settings.DATE_SETTINGS",
+      "tags": [
+        "settings",
+        "system"
+      ]
+    },
+    {
+      "id": "android.settings.LOCALE_SETTINGS",
+      "label": "Language Settings",
+      "action": "android.settings.LOCALE_SETTINGS",
+      "tags": [
+        "settings",
+        "system"
+      ]
+    },
+    {
+      "id": "android.settings.INPUT_METHOD_SETTINGS",
+      "label": "Keyboard Settings",
+      "description": "Installed keyboards and input methods.",
+      "action": "android.settings.INPUT_METHOD_SETTINGS",
+      "tags": [
+        "settings",
+        "system"
+      ]
+    },
+    {
+      "id": "android.settings.HARD_KEYBOARD_SETTINGS",
+      "label": "Physical Keyboard Settings",
+      "action": "android.settings.HARD_KEYBOARD_SETTINGS",
+      "tags": [
+        "settings",
+        "system"
+      ]
+    },
+    {
+      "id": "android.settings.USER_DICTIONARY_SETTINGS",
+      "label": "Personal Dictionary",
+      "action": "android.settings.USER_DICTIONARY_SETTINGS",
+      "tags": [
+        "settings",
+        "system"
+      ]
+    },
+    {
+      "id": "android.settings.LOCATION_SOURCE_SETTINGS",
+      "label": "Location Settings",
+      "action": "android.settings.LOCATION_SOURCE_SETTINGS",
+      "tags": [
+        "settings",
+        "privacy"
+      ]
+    },
+    {
+      "id": "android.settings.SECURITY_SETTINGS",
+      "label": "Security Settings",
+      "action": "android.settings.SECURITY_SETTINGS",
+      "tags": [
+        "settings",
+        "privacy"
+      ]
+    },
+    {
+      "id": "android.settings.PRIVACY_SETTINGS",
+      "label": "Privacy Settings",
+      "action": "android.settings.PRIVACY_SETTINGS",
+      "tags": [
+        "settings",
+        "privacy"
+      ]
+    },
+    {
+      "id": "android.settings.BIOMETRIC_ENROLL",
+      "label": "Enroll Biometrics",
+      "description": "Starts biometric enrollment.",
+      "action": "android.settings.BIOMETRIC_ENROLL",
+      "tags": [
+        "settings",
+        "privacy"
+      ]
+    },
+    {
+      "id": "android.settings.APPLICATION_SETTINGS",
+      "label": "Apps",
+      "action": "android.settings.APPLICATION_SETTINGS",
+      "tags": [
+        "settings",
+        "apps"
+      ]
+    },
+    {
+      "id": "android.settings.MANAGE_APPLICATIONS_SETTINGS",
+      "label": "Installed Apps",
+      "action": "android.settings.MANAGE_APPLICATIONS_SETTINGS",
+      "tags": [
+        "settings",
+        "apps"
+      ]
+    },
+    {
+      "id": "android.settings.MANAGE_ALL_APPLICATIONS_SETTINGS",
+      "label": "All Apps",
+      "description": "Every installed app, including system apps.",
+      "action": "android.settings.MANAGE_ALL_APPLICATIONS_SETTINGS",
+      "tags": [
+        "settings",
+        "apps"
+      ]
+    },
+    {
+      "id": "android.settings.APPLICATION_DETAILS_SETTINGS",
+      "label": "App Info",
+      "description": "One app's info page. Set the data URI to package:<package name> to open a specific app.",
+      "action": "android.settings.APPLICATION_DETAILS_SETTINGS",
+      "data": "package:com.android.settings",
+      "tags": [
+        "settings",
+        "apps"
+      ]
+    },
+    {
+      "id": "android.settings.APPLICATION_DEVELOPMENT_SETTINGS",
+      "label": "Developer Options",
+      "description": "Only opens when developer options are enabled.",
+      "action": "android.settings.APPLICATION_DEVELOPMENT_SETTINGS",
+      "tags": [
+        "settings",
+        "developer"
+      ]
+    },
+    {
+      "id": "android.settings.MANAGE_DEFAULT_APPS_SETTINGS",
+      "label": "Default Apps",
+      "action": "android.settings.MANAGE_DEFAULT_APPS_SETTINGS",
+      "tags": [
+        "settings",
+        "apps"
+      ]
+    },
+    {
+      "id": "android.settings.HOME_SETTINGS",
+      "label": "Default Home App",
+      "action": "android.settings.HOME_SETTINGS",
+      "tags": [
+        "settings",
+        "apps"
+      ]
+    },
+    {
+      "id": "android.settings.APP_OPEN_BY_DEFAULT_SETTINGS",
+      "label": "Open by Default",
+      "description": "Which links an app opens. Set the data URI to package:<package name> to open a specific app.",
+      "action": "android.settings.APP_OPEN_BY_DEFAULT_SETTINGS",
+      "data": "package:com.android.chrome",
+      "tags": [
+        "settings",
+        "apps"
+      ]
+    },
+    {
+      "id": "android.settings.APP_LOCALE_SETTINGS",
+      "label": "App Language",
+      "description": "Per-app language. Set the data URI to package:<package name> to open a specific app.",
+      "action": "android.settings.APP_LOCALE_SETTINGS",
+      "data": "package:com.android.chrome",
+      "minSdk": 33,
+      "tags": [
+        "settings",
+        "apps"
+      ]
+    },
+    {
+      "id": "android.settings.APP_NOTIFICATION_SETTINGS",
+      "label": "App Notifications",
+      "description": "One app's notification settings.",
+      "action": "android.settings.APP_NOTIFICATION_SETTINGS",
+      "extras": [
+        {
+          "key": "android.provider.extra.APP_PACKAGE",
+          "type": "string",
+          "description": "Package whose settings to show.",
+          "required": true,
+          "example": "com.android.chrome"
+        }
+      ],
+      "tags": [
+        "settings",
+        "notifications"
+      ]
+    },
+    {
+      "id": "android.settings.CHANNEL_NOTIFICATION_SETTINGS",
+      "label": "Notification Channel",
+      "description": "One notification channel of an app.",
+      "action": "android.settings.CHANNEL_NOTIFICATION_SETTINGS",
+      "extras": [
+        {
+          "key": "android.provider.extra.APP_PACKAGE",
+          "type": "string",
+          "description": "Package whose settings to show.",
+          "required": true,
+          "example": "com.android.chrome"
+        },
+        {
+          "key": "android.provider.extra.CHANNEL_ID",
+          "type": "string",
+          "description": "Channel id, as the app registered it.",
+          "required": true
+        }
+      ],
+      "tags": [
+        "settings",
+        "notifications"
+      ]
+    },
+    {
+      "id": "android.settings.ALL_APPS_NOTIFICATION_SETTINGS",
+      "label": "All App Notifications",
+      "action": "android.settings.ALL_APPS_NOTIFICATION_SETTINGS",
+      "minSdk": 33,
+      "tags": [
+        "settings",
+        "notifications"
+      ]
+    },
+    {
+      "id": "android.settings.NOTIFICATION_LISTENER_SETTINGS",
+      "label": "Notification Access",
+      "description": "Apps allowed to read notifications.",
+      "action": "android.settings.NOTIFICATION_LISTENER_SETTINGS",
+      "tags": [
+        "settings",
+        "notifications",
+        "special-access"
+      ]
+    },
+    {
+      "id": "android.settings.NOTIFICATION_POLICY_ACCESS_SETTINGS",
+      "label": "Do Not Disturb Access",
+      "action": "android.settings.NOTIFICATION_POLICY_ACCESS_SETTINGS",
+      "tags": [
+        "settings",
+        "notifications",
+        "special-access"
+      ]
+    },
+    {
+      "id": "android.settings.action.MANAGE_OVERLAY_PERMISSION",
+      "label": "Display Over Other Apps",
+      "description": "Draw-over-apps permission. Set the data URI to package:<package name> to open a specific app.",
+      "action": "android.settings.action.MANAGE_OVERLAY_PERMISSION",
+      "tags": [
+        "settings",
+        "special-access"
+      ]
+    },
+    {
+      "id": "android.settings.action.MANAGE_WRITE_SETTINGS",
+      "label": "Modify System Settings",
+      "description": "Write-settings permission. Set the data URI to package:<package name> to open a specific app.",
+      "action": "android.settings.action.MANAGE_WRITE_SETTINGS",
+      "tags": [
+        "settings",
+        "special-access"
+      ]
+    },
+    {
+      "id": "android.settings.USAGE_ACCESS_SETTINGS",
+      "label": "Usage Access",
+      "action": "android.settings.USAGE_ACCESS_SETTINGS",
+      "tags": [
+        "settings",
+        "special-access"
+      ]
+    },
+    {
+      "id": "android.settings.MANAGE_UNKNOWN_APP_SOURCES",
+      "label": "Install Unknown Apps",
+      "description": "Which apps may install other apps. Set the data URI to package:<package name> to open a specific app.",
+      "action": "android.settings.MANAGE_UNKNOWN_APP_SOURCES",
+      "tags": [
+        "settings",
+        "special-access"
+      ]
+    },
+    {
+      "id": "android.settings.REQUEST_SCHEDULE_EXACT_ALARM",
+      "label": "Alarms and Reminders",
+      "description": "Exact alarm permission. Set the data URI to package:<package name> to open a specific app.",
+      "action": "android.settings.REQUEST_SCHEDULE_EXACT_ALARM",
+      "data": "package:com.android.deskclock",
+      "tags": [
+        "settings",
+        "special-access"
+      ]
+    },
+    {
+      "id": "android.settings.MANAGE_ALL_FILES_ACCESS_PERMISSION",
+      "label": "All Files Access",
+      "action": "android.settings.MANAGE_ALL_FILES_ACCESS_PERMISSION",
+      "tags": [
+        "settings",
+        "special-access"
+      ]
+    },
+    {
+      "id": "android.settings.MANAGE_APP_ALL_FILES_ACCESS_PERMISSION",
+      "label": "All Files Access for an App",
+      "description": "Set the data URI to package:<package name> to open a specific app.",
+      "action": "android.settings.MANAGE_APP_ALL_FILES_ACCESS_PERMISSION",
+      "data": "package:com.android.chrome",
+      "tags": [
+        "settings",
+        "special-access"
+      ]
+    },
+    {
+      "id": "android.settings.REQUEST_MANAGE_MEDIA",
+      "label": "Media Management",
+      "description": "Apps allowed to manage media without asking. Set the data URI to package:<package name> to open a specific app.",
+      "action": "android.settings.REQUEST_MANAGE_MEDIA",
+      "tags": [
+        "settings",
+        "special-access"
+      ]
+    },
+    {
+      "id": "android.settings.MANAGE_APP_USE_FULL_SCREEN_INTENT",
+      "label": "Full Screen Notifications",
+      "description": "Set the data URI to package:<package name> to open a specific app.",
+      "action": "android.settings.MANAGE_APP_USE_FULL_SCREEN_INTENT",
+      "data": "package:com.android.deskclock",
+      "minSdk": 34,
+      "tags": [
+        "settings",
+        "special-access"
+      ]
+    },
+    {
+      "id": "android.settings.IGNORE_BATTERY_OPTIMIZATION_SETTINGS",
+      "label": "Battery Optimization",
+      "description": "Apps excluded from battery optimization.",
+      "action": "android.settings.IGNORE_BATTERY_OPTIMIZATION_SETTINGS",
+      "tags": [
+        "settings",
+        "battery"
+      ]
+    },
+    {
+      "id": "android.settings.BATTERY_SAVER_SETTINGS",
+      "label": "Battery Saver",
+      "action": "android.settings.BATTERY_SAVER_SETTINGS",
+      "tags": [
+        "settings",
+        "battery"
+      ]
+    },
+    {
+      "id": "android.settings.ACCESSIBILITY_SETTINGS",
+      "label": "Accessibility Settings",
+      "action": "android.settings.ACCESSIBILITY_SETTINGS",
+      "tags": [
+        "settings",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "android.settings.CAPTIONING_SETTINGS",
+      "label": "Caption Settings",
+      "action": "android.settings.CAPTIONING_SETTINGS",
+      "tags": [
+        "settings",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "android.settings.PRINT_SETTINGS",
+      "label": "Printing Settings",
+      "action": "android.settings.PRINT_SETTINGS",
+      "tags": [
+        "settings",
+        "system"
+      ]
+    },
+    {
+      "id": "android.settings.SYNC_SETTINGS",
+      "label": "Accounts and Sync",
+      "action": "android.settings.SYNC_SETTINGS",
+      "tags": [
+        "settings",
+        "accounts"
+      ]
+    },
+    {
+      "id": "android.settings.ADD_ACCOUNT_SETTINGS",
+      "label": "Add Account",
+      "action": "android.settings.ADD_ACCOUNT_SETTINGS",
+      "tags": [
+        "settings",
+        "accounts"
+      ]
+    },
+    {
+      "id": "android.settings.INTERNAL_STORAGE_SETTINGS",
+      "label": "Storage Settings",
+      "action": "android.settings.INTERNAL_STORAGE_SETTINGS",
+      "tags": [
+        "settings",
+        "storage"
+      ]
+    },
+    {
+      "id": "android.settings.DEVICE_INFO_SETTINGS",
+      "label": "About Phone",
+      "action": "android.settings.DEVICE_INFO_SETTINGS",
+      "tags": [
+        "settings",
+        "system"
+      ]
+    },
+    {
+      "id": "android.settings.SHOW_REGULATORY_INFO",
+      "label": "Regulatory Information",
+      "action": "android.settings.SHOW_REGULATORY_INFO",
+      "tags": [
+        "settings",
+        "system"
+      ]
+    },
+    {
+      "id": "android.settings.VOICE_INPUT_SETTINGS",
+      "label": "Voice Input Settings",
+      "action": "android.settings.VOICE_INPUT_SETTINGS",
+      "tags": [
+        "settings",
+        "system"
+      ]
+    },
+    {
+      "id": "android.settings.WEBVIEW_SETTINGS",
+      "label": "WebView Implementation",
+      "description": "Developer setting for the WebView provider.",
+      "action": "android.settings.WEBVIEW_SETTINGS",
+      "tags": [
+        "settings",
+        "developer"
+      ]
+    },
+    {
+      "id": "android.settings.panel.action.INTERNET_CONNECTIVITY",
+      "label": "Internet Panel",
+      "description": "Bottom-sheet panel for Wi-Fi and mobile data.",
+      "action": "android.settings.panel.action.INTERNET_CONNECTIVITY",
+      "tags": [
+        "settings",
+        "panel",
+        "network"
+      ]
+    },
+    {
+      "id": "android.settings.panel.action.WIFI",
+      "label": "Wi-Fi Panel",
+      "description": "Bottom-sheet Wi-Fi panel.",
+      "action": "android.settings.panel.action.WIFI",
+      "tags": [
+        "settings",
+        "panel",
+        "network"
+      ]
+    },
+    {
+      "id": "android.settings.panel.action.NFC",
+      "label": "NFC Panel",
+      "action": "android.settings.panel.action.NFC",
+      "tags": [
+        "settings",
+        "panel",
+        "network"
+      ]
+    },
+    {
+      "id": "android.settings.panel.action.VOLUME",
+      "label": "Volume Panel",
+      "action": "android.settings.panel.action.VOLUME",
+      "tags": [
+        "settings",
+        "panel",
+        "sound"
+      ]
+    }
+  ]
+}
