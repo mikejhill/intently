@@ -1,23 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- A window frame with a launch arrow: "open any screen". -->
+<!-- The Intently mark from docs/brand/icon.svg: an arrow sent through the opening of a target ring.
+     The 512-unit mark is scaled into the adaptive icon's 66dp safe zone. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <path
-        android:fillColor="#00000000"
-        android:pathData="M34,38h40a4,4 0,0 1,4 4v28a4,4 0,0 1,-4 4h-40a4,4 0,0 1,-4 -4v-28a4,4 0,0 1,4 -4z"
-        android:strokeWidth="4"
-        android:strokeColor="#FFFFFF" />
-    <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M30,46h48v4h-48z" />
-    <path
-        android:fillColor="#00000000"
-        android:pathData="M46,66l16,-16M50,50h12v12"
-        android:strokeWidth="4"
-        android:strokeColor="#8AD4FF"
-        android:strokeLineCap="round"
-        android:strokeLineJoin="round" />
+    <group
+        android:scaleX="0.147"
+        android:scaleY="0.147"
+        android:translateX="16.65"
+        android:translateY="16.35">
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M177.3,181.8 A140,140 0,1 1,177.3 330.2 M72,256 H290 M240,200 L296,256 L240,312"
+            android:strokeWidth="44"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
 </vector>

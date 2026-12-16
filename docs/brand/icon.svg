@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Intently</title>
+  <!-- An arrow sent through the opening of a target ring: an intent reaching inside an app. -->
+  <rect width="512" height="512" rx="116" fill="#4A5BD4"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="44" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M177.3 181.8 A140 140 0 1 1 177.3 330.2"/>
+    <path d="M72 256 H290"/>
+    <path d="M240 200 L296 256 L240 312"/>
+  </g>
+</svg>

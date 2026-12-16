@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 240" width="790" height="240">
+  <title>Intently</title>
+  <g transform="translate(16 16) scale(0.40625)">
+    <rect width="512" height="512" rx="116" fill="#4A5BD4"/>
+    <g fill="none" stroke="#FFFFFF" stroke-width="44" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M177.3 181.8 A140 140 0 1 1 177.3 330.2"/>
+      <path d="M72 256 H290"/>
+      <path d="M240 200 L296 256 L240 312"/>
+    </g>
+  </g>
+  <text x="264" y="168" font-family="Roboto" font-weight="700" font-size="150" letter-spacing="-2" fill="#1C1B1F">Intently</text>
+</svg>
