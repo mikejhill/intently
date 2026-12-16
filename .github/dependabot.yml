@@ -1,0 +1,21 @@
+# Weekly update PRs for Gradle dependencies and GitHub Actions.
+version: 2
+updates:
+  - package-ecosystem: gradle
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      kotlin-and-tooling:
+        patterns: ["org.jetbrains.kotlin*", "com.google.devtools.ksp*", "com.android.tools.build*", "com.android.*"]
+      androidx:
+        patterns: ["androidx.*"]
+      test:
+        patterns: ["org.junit*", "org.robolectric*", "app.cash.turbine*", "com.lemonappdev*"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
