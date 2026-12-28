@@ -7,9 +7,11 @@ updates:
       interval: weekly
     commit-message:
       prefix: ci
+    # Major updates get their own PRs, so that one does not hold up the others.
     groups:
       actions:
         patterns: ["*"]
+        update-types: [minor, patch]
     cooldown:
       default-days: 7
 
@@ -22,9 +24,12 @@ updates:
     groups:
       kotlin-and-tooling:
         patterns: ["org.jetbrains.kotlin*", "com.google.devtools.ksp*", "com.android.tools.build*", "com.android.*"]
+        update-types: [minor, patch]
       androidx:
         patterns: ["androidx.*"]
+        update-types: [minor, patch]
       test:
         patterns: ["org.junit*", "org.robolectric*", "app.cash.turbine*", "com.lemonappdev*"]
+        update-types: [minor, patch]
     cooldown:
       default-days: 7
