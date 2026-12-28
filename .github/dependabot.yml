@@ -1,21 +1,35 @@
 # Weekly update PRs for Gradle dependencies and GitHub Actions.
 version: 2
 updates:
-  - package-ecosystem: gradle
-    directory: /
-    schedule:
-      interval: weekly
-    groups:
-      kotlin-and-tooling:
-        patterns: ["org.jetbrains.kotlin*", "com.google.devtools.ksp*", "com.android.tools.build*", "com.android.*"]
-      androidx:
-        patterns: ["androidx.*"]
-      test:
-        patterns: ["org.junit*", "org.robolectric*", "app.cash.turbine*", "com.lemonappdev*"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
+    commit-message:
+      prefix: ci
+    # Major updates get their own PRs, so that one does not hold up the others.
     groups:
       actions:
         patterns: ["*"]
+        update-types: [minor, patch]
+    cooldown:
+      default-days: 7
+
+  - package-ecosystem: gradle
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: build
+    groups:
+      kotlin-and-tooling:
+        patterns: ["org.jetbrains.kotlin*", "com.google.devtools.ksp*", "com.android.tools.build*", "com.android.*"]
+        update-types: [minor, patch]
+      androidx:
+        patterns: ["androidx.*"]
+        update-types: [minor, patch]
+      test:
+        patterns: ["org.junit*", "org.robolectric*", "app.cash.turbine*", "com.lemonappdev*"]
+        update-types: [minor, patch]
+    cooldown:
+      default-days: 7
