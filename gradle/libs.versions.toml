@@ -28,7 +28,7 @@ espresso = "3.7.0"
 konsist = "0.18.1"
 
 # Quality tooling
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.8"
 ktlintGradle = "14.2.0"
 ktlint = "1.8.0"
 composeRules = "0.6.8"
